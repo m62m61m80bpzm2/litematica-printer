@@ -1,0 +1,18 @@
+plugins {
+    id 'java-gradle-plugin'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+gradlePlugin {
+    plugins {
+        modPlugin {
+            id = 'mod-plugin'
+            implementationClass = 'ModPlugin'
+        }
+    }
+}

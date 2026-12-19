@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net'
+        }
+    }
+}
+
+// Improved build: only the Minecraft 26.2 adapter is part of this source package.
+['26.2'].each { version ->
+    include(":${version}")
+    project(":${version}").with {
+        projectDir = file("versions/${version}")
+        buildFileName = '../../build.fabric.gradle'
+    }
+}
+
+include ':core'

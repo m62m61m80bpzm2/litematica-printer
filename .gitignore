@@ -1,0 +1,54 @@
+# Gradle and build outputs
+.gradle/
+**/build/
+**/libs/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Runtime output
+run/
+**/run/
+logs/
+**/logs/
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDEs and editors
+.idea/
+.idea_modules/
+.run/
+.settings/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+out/
+bin/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Local configuration and tools
+.env
+.env.*
+!.env.example
+.trae/
+.sisyphus/
+.omo/
+AGENTS.md
+*.factorypath
+*.bak
+*.tmp
